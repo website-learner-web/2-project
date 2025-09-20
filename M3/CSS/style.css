@@ -1,0 +1,109 @@
+ul{
+    margin: 30px;
+    display: flex;
+    justify-content: space-between;
+
+}
+a:active{
+    color:green;
+}
+body{
+    background-color: hotpink;
+}
+footer{
+    color: white;
+}
+li{
+    display: inline;
+    padding: 20px;
+    border-width: 10px;
+    border-color: black;
+    border-style: solid;
+    
+}
+li:hover{
+    color: deeppink;
+    background-color: gold;
+}
+li:active{
+    color:black;
+    background-color: darkgray;
+}
+header{
+    color: blue;
+}
+.one{
+    text-align: center;
+}
+.two{
+    display: flex;
+    justify-content: center;
+}
+.three{
+    text-align: center;
+}
+.four{
+    text-align: center;
+}
+.five img{
+    padding: 8px;
+    border-width: 10px;
+    border-color: black;
+    border-style: solid;
+    border-radius: 20%;
+    margin: 100px;
+    margin-left: 20px;
+}
+.five img:hover{
+    background-color:  green;
+}
+.five img:active{
+    background-color: white;
+}
+.five{
+    
+    display:grid ;
+    grid-template-columns:200px 200px ;
+    grid-template-rows: 200px 200px ;
+    justify-content:space-evenly;
+    gap: 50px;
+}
+.six{
+    text-align: center;
+    color: white;
+}
+.eleven{
+    text-align: center;
+    color:black;
+}
+.nine{
+    text-align: center;
+    color: white;
+}
+.eight{
+    width: 75%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 150px;
+}
+.eight img{
+    margin: 20px;
+    padding: 15px;
+    border: 10px  black;
+    border-style: solid;
+    
+}
+
+.eight img:nth-child(even){
+    border-radius: 50%;
+}
+.eight img:nth-child(odd){
+    border-radius: 20%;
+}
+.eight img:hover{
+    background-color: aqua;
+}
+.eight img:active{
+    background-color: darkorchid;
+}
